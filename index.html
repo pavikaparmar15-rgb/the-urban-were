@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UrbanVibe Admin - Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-container">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="logo">
+        <h2>UrbanVibe</h2>
+        <span>ADMIN</span>
+      </div>
+      <nav class="admin-nav">
+        <a href="#dashboard" class="nav-item active">
+          <span>📊</span> Dashboard
+        </a>
+        <a href="#products" class="nav-item">
+          <span>🧥</span> Products
+        </a>
+        <a href="#orders" class="nav-item">
+          <span>📦</span> Orders
+        </a>
+        <a href="#users" class="nav-item">
+          <span>👥</span> Users
+        </a>
+        <a href="#settings" class="nav-item">
+          <span>⚙️</span> Settings
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <!-- HEADER -->
+      <header class="admin-header">
+        <h1 id="page-title">Dashboard</h1>
+        <div class="user-profile">
+          <span>Admin</span>
+          <button class="logout-btn">Logout</button>
+        </div>
+      </header>
+
+      <!-- DASHBOARD -->
+      <section id="dashboard" class="admin-section active">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3>Total Products</h3>
+            <div class="stat-number" id="total-products">0</div>
+          </div>
+          <div class="stat-card">
+            <h3>Total Orders</h3>
+            <div class="stat-number" id="total-orders">0</div>
+          </div>
+          <div class="stat-card">
+            <h3>Total Revenue</h3>
+            <div class="stat-number" id="total-revenue">$0</div>
+          </div>
+          <div class="stat-card">
+            <h3>Active Users</h3>
+            <div class="stat-number" id="active-users">0</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTS SECTION -->
+      <section id="products" class="admin-section">
+        <div class="section-header">
+          <h2>Manage Products</h2>
+          <button class="add-btn" onclick="openProductModal()">+ Add New Product</button>
+        </div>
+        <div class="table-container">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Image</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="products-table">
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ORDERS SECTION -->
+      <section id="orders" class="admin-section">
+        <div class="section-header">
+          <h2>Manage Orders</h2>
+        </div>
+        <div class="table-container">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="orders-table">
+              <tr><td colspan="5">No orders yet</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- USERS SECTION -->
+      <section id="users" class="admin-section">
+        <div class="section-header">
+          <h2>Manage Users</h2>
+        </div>
+        <div class="table-container">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="users-table">
+              <tr><td colspan="5">No users yet</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SETTINGS SECTION -->
+      <section id="settings" class="admin-section">
+        <div class="settings-grid">
+          <div class="setting-card">
+            <h3>Site Settings</h3>
+            <div class="form-group">
+              <label>Site Title</label>
+              <input type="text" id="site-title" value="UrbanVibe">
+            </div>
+            <div class="form-group">
+              <label>Hero Text</label>
+              <input type="text" id="hero-text" value="NextGen Streetwear">
+            </div>
+            <button class="save-btn" onclick="saveSettings()">Save Settings</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- PRODUCT MODAL -->
+  <div id="product-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modal-title">Add Product</h3>
+        <span class="close" onclick="closeProductModal()">&times;</span>
+      </div>
+      <form id="product-form">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" id="product-name" required>
+        </div>
+        <div class="form-group">
+          <label>Price</label>
+          <input type="number" id="product-price" step="0.01" required>
+        </div>
+        <div class="form-group">
+          <label>Image URL</label>
+          <input type="url" id="product-image" placeholder="https://images.unsplash.com/...">
+        </div>
+        <div class="form-group">
+          <label>Status</label>
+          <select id="product-status">
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+          </select>
+        </div>3   
+        <div class="form-actions">
+          <button type="submit" class="save-btn">Save Product</button>
+          <button type="button" class="cancel-btn" onclick="closeProductModal()">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

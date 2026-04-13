@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - UrbanVibe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <div class="auth-container">
+    <!-- BACKGROUND ANIMATIONS -->
+    <canvas id="particles"></canvas>
+    <div class="floating-elements" id="floats"></div>
+
+    <!-- AUTH BOX -->
+    <div class="auth-box">
+      <div class="logo">
+        <h1>UrbanVibe</h1>
+        <span>Join The Movement</span>
+      </div>
+
+      <form id="register-form" class="auth-form">
+        <h2>Create Account</h2>
+        <p>Join the future of streetwear</p>
+        
+        <div class="input-row">
+          <div class="input-group">
+            <label>First Name</label>
+            <input type="text" id="first-name" placeholder="John" required>
+          </div>
+          <div class="input-group">
+            <label>Last Name</label>
+            <input type="text" id="last-name" placeholder="Doe" required>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" id="register-email" placeholder="john@example.com" required>
+          <span class="input-icon">📧</span>
+        </div>
+
+        <div class="input-row">
+          <div class="input-group">
+            <label>Password</label>
+            <input type="password" id="register-password" placeholder="••••••••" required>
+          </div>
+          <div class="input-group">
+            <label>Confirm Password</label>
+            <input type="password" id="confirm-password" placeholder="••••••••" required>
+          </div>
+        </div>
+
+        <div class="form-options">
+          <label class="checkbox-group">
+            <input type="checkbox" id="terms" required>
+            <span class="checkmark"></span>
+            I agree to Terms & Privacy Policy
+          </label>
+        </div>
+
+        <button type="submit" class="auth-btn primary">Create Account</button>
+        
+        <div class="divider">
+          <span>or</span>
+        </div>
+
+        <button type="button" class="auth-btn secondary" onclick="showLogin()">
+          Sign In Instead
+        </button>
+
+        <p class="switch-link">
+          Already have an account? <a href="login.html">Sign in here</a>
+        </p>
+      </form>
+    </div>
+
+    <!-- ALERTS -->
+    <div id="alert-success" class="alert alert-success">Account created! Redirecting to login...</div>
+    <div id="alert-error" class="alert alert-error">Password mismatch or email already exists.</div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

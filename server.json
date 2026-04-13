@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Cotton T-Shirt",
+    "image": "https://placehold.co/600x400?text=cotton-tshirt.jpg",
+    "price": 19.99,
+    "discountPrice": 14.99,
+    "rating": 4.2
+  },
+  {
+    "id": 2,
+    "name": "Denim Jeans",
+    "image": "https://placehold.co/600x400?text=denim-jeans.jpg",
+    "price": 49.99,
+    "discountPrice": 39.99,
+    "rating": 4.5
+  },
+  {
+    "id": 3,
+    "name": "Summer Dress",
+    "image": "https://placehold.co/600x400?text=summer-dress.jpg",
+    "price": 39.99,
+    "discountPrice": 29.99,
+    "rating": 4.0
+  },
+  {
+    "id": 4,
+    "name": "Leather Jacket",
+    "image": "https://placehold.co/600x400?text=leather-jacket.jpg",
+    "price": 99.99,
+    "discountPrice": 79.99,
+    "rating": 4.7
+  },
+  {
+    "id": 5,
+    "name": "Wool Sweater",
+    "image": "https://placehold.co/600x400?text=wool-sweater.jpg",
+    "price": 59.99,
+    "discountPrice": 49.99,
+    "rating": 4.3
+  },
+  {
+    "id": 6,
+    "name": "Running Shorts",
+    "image": "https://placehold.co/600x400?text=running-shorts.jpg",
+    "price": 24.99,
+    "discountPrice": 19.99,
+    "rating": 4.1
+  },
+  {
+    "id": 7,
+    "name": "Formal Shirt",
+    "image": "https://placehold.co/600x400?text=formal-shirt.jpg",
+    "price": 34.99,
+    "discountPrice": 27.99,
+    "rating": 4.4
+  },
+  {
+    "id": 8,
+    "name": "Casual Hoodie",
+    "image": "https://placehold.co/600x400?text=casual-hoodie.jpg",
+    "price": 44.99,
+    "discountPrice": 36.99,
+    "rating": 4.6
+  },
+  {
+    "id": 9,
+    "name": "Skirt",
+    "image": "https://placehold.co/600x400?text=skirt.jpg",
+    "price": 29.99,
+    "discountPrice": 24.99,
+    "rating": 4.0
+  },
+  {
+    "id": 10,
+    "name": "Cargo Pants",
+    "image": "https://placehold.co/600x400?text=cargo-pants.jpg",
+    "price": 54.99,
+    "discountPrice": 44.99,
+    "rating": 4.2
+  },
+  {
+    "id": 11,
+    "name": "Blouse",
+    "image": "https://placehold.co/600x400?text=blouse.jpg",
+    "price": 32.99,
+    "discountPrice": 26.99,
+    "rating": 4.3
+  },
+  {
+    "id": 12,
+    "name": "Winter Coat",
+    "image": "https://placehold.co/600x400?text=winter-coat.jpg",
+    "price": 119.99,
+    "discountPrice": 99.99,
+    "rating": 4.8
+  },
+  {
+    "id": 13,
+    "name": "Athletic Leggings",
+    "image": "https://placehold.co/600x400?text=athletic-leggings.jpg",
+    "price": 39.99,
+    "discountPrice": 31.99,
+    "rating": 4.5
+  },
+  {
+    "id": 14,
+    "name": "Polo Shirt",
+    "image": "https://placehold.co/600x400?text=polo-shirt.jpg",
+    "price": 27.99,
+    "discountPrice": 22.99,
+    "rating": 4.1
+  },
+  {
+    "id": 15,
+    "name": "Maxi Dress",
+    "image": "https://placehold.co/600x400?text=maxi-dress.jpg",
+    "price": 49.99,
+    "discountPrice": 39.99,
+    "rating": 4.4
+  },
+  {
+    "id": 16,
+    "name": "Cardigan",
+    "image": "https://placehold.co/600x400?text=cardigan.jpg",
+    "price": 42.99,
+    "discountPrice": 34.99,
+    "rating": 4.2
+  },
+  {
+    "id": 17,
+    "name": "Chinos",
+    "image": "https://placehold.co/600x400?text=chinos.jpg",
+    "price": 37.99,
+    "discountPrice": 29.99,
+    "rating": 4.0
+  },
+  {
+    "id": 18,
+    "name": "Tank Top",
+    "image": "https://placehold.co/600x400?text=tank-top.jpg",
+    "price": 16.99,
+    "discountPrice": 13.99,
+    "rating": 4.3
+  },
+  {
+    "id": 19,
+    "name": "Blazer",
+    "image": "https://placehold.co/600x400?text=blazer.jpg",
+    "price": 89.99,
+    "discountPrice": 74.99,
+    "rating": 4.6
+  },
+  {
+    "id": 20,
+    "name": "Jumpsuit",
+    "image": "https://placehold.co/600x400?text=jumpsuit.jpg",
+    "price": 64.99,
+    "discountPrice": 54.99,
+    "rating": 4.4
+  }
+]
